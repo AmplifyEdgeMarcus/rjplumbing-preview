@@ -11,7 +11,7 @@
 <meta property="og:title" content="Plumber in Vancouver, WA | Family-Owned | RJ Plumbing Services">
 <meta property="og:description" content="Friendly, family-owned home plumbers serving Vancouver and Clark County. Water heaters, drains, sewer lines, repipes and more. Call (360) 954-6893.">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Plumber","name":"RJ Plumbing Services","url":"https://www.rjplumbingservice.com/","telephone":"+1-360-954-6893","email":"rjplumbingservicesllc@gmail.com","description":"Family-owned residential plumbing company serving Vancouver and Clark County, WA. Water heaters, drain cleaning, sewer and main line repair, leak detection, repiping, fixtures, water softeners and garbage disposals.","address":{"@type":"PostalAddress","addressLocality":"Vancouver","addressRegion":"WA","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"17:00"}],"areaServed":[{"@type":"AdministrativeArea","name":"Clark County, WA"},{"@type":"City","name":"Vancouver"},{"@type":"City","name":"Battle Ground"},{"@type":"City","name":"Ridgefield"},{"@type":"City","name":"Woodland"},{"@type":"City","name":"Camas"},{"@type":"City","name":"Washougal"},{"@type":"City","name":"La Center"},{"@type":"Place","name":"Brush Prairie"},{"@type":"Place","name":"Hockinson"},{"@type":"Place","name":"Salmon Creek"},{"@type":"Place","name":"Hazel Dell"},{"@type":"Place","name":"Felida"},{"@type":"Place","name":"Orchards"},{"@type":"Place","name":"Amboy"},{"@type":"Place","name":"Yacolt"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Home Plumbing Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Water Heater Services"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Drain Cleaning"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Sewer & Main Line Repair"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Leak Detection & Repair"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Repiping & Remodels"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Faucets & Fixtures"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Water Softeners"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Garbage Disposals"}}]}}
+{"@context":"https://schema.org","@type":"Plumber","name":"RJ Plumbing Services","url":"https://www.rjplumbingservice.com/","telephone":"+1-360-954-6893","description":"Family-owned residential plumbing company serving Vancouver and Clark County, WA. Water heaters, drain cleaning, sewer and main line repair, leak detection, repiping, fixtures, water softeners and garbage disposals.","address":{"@type":"PostalAddress","addressLocality":"Vancouver","addressRegion":"WA","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"17:00"}],"areaServed":[{"@type":"AdministrativeArea","name":"Clark County, WA"},{"@type":"City","name":"Vancouver"},{"@type":"City","name":"Battle Ground"},{"@type":"City","name":"Ridgefield"},{"@type":"City","name":"Woodland"},{"@type":"City","name":"Camas"},{"@type":"City","name":"Washougal"},{"@type":"City","name":"La Center"},{"@type":"Place","name":"Brush Prairie"},{"@type":"Place","name":"Hockinson"},{"@type":"Place","name":"Salmon Creek"},{"@type":"Place","name":"Hazel Dell"},{"@type":"Place","name":"Felida"},{"@type":"Place","name":"Orchards"},{"@type":"Place","name":"Amboy"},{"@type":"Place","name":"Yacolt"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Home Plumbing Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Water Heater Services"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Drain Cleaning"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Sewer & Main Line Repair"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Leak Detection & Repair"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Repiping & Remodels"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Faucets & Fixtures"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Water Softeners"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Garbage Disposals"}}]}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -120,7 +120,9 @@ section{position:relative}
 .textlink:hover{color:var(--gold2)}
 /* services */
 .wave{display:block;width:100%;height:46px;margin-bottom:-1px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cards{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
+.cards .card{grid-column:span 2}
+.cards .card:nth-child(n+7){grid-column:span 3}
 .card{background:var(--navy3);border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;display:flex;flex-direction:column;gap:8px;transition:transform .2s,border-color .2s}
 .card:hover{transform:translateY(-4px);border-color:var(--gold)}
 .card .ico{margin-bottom:8px}
@@ -250,7 +252,7 @@ footer.site{background:#0b131b;color:#c3cfda;padding:60px 0 28px;font-size:.95re
  .navbar a{padding:15px 24px;border-top:1px solid rgba(0,0,0,.12);white-space:normal}
  .split,.why,.area{grid-template-columns:1fr;gap:36px}
  .why .photo{position:relative;top:0;aspect-ratio:3/2}
- .cards{grid-template-columns:repeat(2,1fr)}
+ .cards{grid-template-columns:repeat(2,1fr)}.cards .card,.cards .card:nth-child(n+7){grid-column:auto}
  .revs{grid-template-columns:1fr}
  .sec{padding:72px 0}
  .intro .photo{order:-1}
@@ -371,10 +373,10 @@ footer.site{background:#0b131b;color:#c3cfda;padding:60px 0 28px;font-size:.95re
 <section class="trust" aria-label="Why homeowners trust RJ Plumbing">
  <div class="wrap">
   <ul>
-   <li><span class="ico"><svg><use href="#i-shield"/></svg></span><span><b>Licensed, Bonded &amp; Insured</b>Your home is in good hands</span></li>
-   <li><span class="ico"><svg><use href="#i-star"/></svg></span><span><b>Highly Rated</b>By your Clark County neighbors</span></li>
-   <li><span class="ico"><svg><use href="#i-heart"/></svg></span><span><b>Always Friendly &amp; Respectful</b>Clear, plain-English answers</span></li>
-   <li><span class="ico"><svg><use href="#i-home"/></svg></span><span><b>Homes Only, Always</b>Mon–Fri, 8am–5pm</span></li>
+   <li><span class="ico"><svg><use href="#i-star"/></svg></span><span><b>Highly Rated by Your Clark County Neighbors</b></span></li>
+   <li><span class="ico"><svg><use href="#i-heart"/></svg></span><span><b>Always Friendly &amp; Respectful</b></span></li>
+   <li><span class="ico"><svg><use href="#i-shield"/></svg></span><span><b>Licensed, Bonded &amp; Insured</b></span></li>
+   <li><span class="ico"><svg><use href="#i-clock"/></svg></span><span><b>Mon–Fri, 8am–5pm</b></span></li>
   </ul>
  </div>
 </section>
@@ -412,7 +414,6 @@ footer.site{background:#0b131b;color:#c3cfda;padding:60px 0 28px;font-size:.95re
    <article class="card"><span class="ico"><svg><use href="#i-faucet"/></svg></span><h3>Faucets &amp; Fixtures</h3><p>Leaky faucets, wobbly toilets and worn-out shower valves, repaired or replaced with fixtures you'll love.</p><a class="more" href="#" data-soon="Faucet &amp; Fixture Repair &amp; Replacement">Faucet &amp; Fixture Repair &amp; Replacement <svg width="16" height="16"><use href="#i-arrow"/></svg></a></article>
    <article class="card"><span class="ico"><svg><use href="#i-soft"/></svg></span><h3>Water Softeners</h3><p>Hard water leaves spots, scale and dry skin behind. A whole-home softener protects your pipes and appliances.</p><a class="more" href="#" data-soon="Water Softener Installation">Water Softener Installation <svg width="16" height="16"><use href="#i-arrow"/></svg></a></article>
    <article class="card"><span class="ico"><svg><use href="#i-disp"/></svg></span><h3>Garbage Disposals</h3><p>Jammed, humming or leaking? We repair and install disposals so your kitchen keeps moving.</p><a class="more" href="#" data-soon="Garbage Disposal Repair &amp; Replacement">Garbage Disposal Repair &amp; Replacement <svg width="16" height="16"><use href="#i-arrow"/></svg></a></article>
-   <article class="card" style="background:transparent;border-style:dashed;border-color:rgba(222,157,61,.55);justify-content:center;text-align:center;align-items:center"><span class="ico"><svg><use href="#i-phone"/></svg></span><h3>Not sure what you need?</h3><p style="flex:0">Give us a call and we'll point you in the right direction.</p><a class="btn" style="margin-top:10px" href="tel:+13609546893">(360) 954-6893</a></article>
   </div>
   <div class="urgent" id="emergency">
    <span class="ico"><svg><use href="#i-alert"/></svg></span>
@@ -534,7 +535,7 @@ footer.site{background:#0b131b;color:#c3cfda;padding:60px 0 28px;font-size:.95re
    </div>
    <div><h4>Services</h4><ul><li><a href="#services">Water Heater Services</a></li><li><a href="#services">Drain Cleaning</a></li><li><a href="#services">Sewer &amp; Main Line Repair</a></li><li><a href="#services">Leak Detection &amp; Repair</a></li><li><a href="#services">Repiping &amp; Remodels</a></li></ul></div>
    <div><h4>Company</h4><ul><li><a href="#why">Why RJ</a></li><li><a href="#how">How It Works</a></li><li><a href="#area">Service Area</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#faq">FAQs</a></li></ul></div>
-   <div><h4>Contact</h4><ul><li><a href="tel:+13609546893">(360) 954-6893</a></li><li><a href="mailto:rjplumbingservicesllc@gmail.com">rjplumbingservicesllc@gmail.com</a></li><li>Mon–Fri, 8am–5pm</li><li>Vancouver &amp; Clark County, WA</li></ul></div>
+   <div><h4>Contact</h4><ul><li><a href="tel:+13609546893">(360) 954-6893</a></li><li>Mon–Fri, 8am–5pm</li><li>Vancouver &amp; Clark County, WA</li></ul></div>
   </div>
   <div class="fbottom"><span>© 2026 RJ Plumbing Services. All rights reserved.</span><span>Licensed in Washington · Plumbing Contractor RJPLUPS797M8 · Construction Contractor RJPLUPS803LT · Bonded &amp; insured</span></div>
  </div>
@@ -583,6 +584,9 @@ footer.site{background:#0b131b;color:#c3cfda;padding:60px 0 28px;font-size:.95re
   urgent:["Burst pipe or overflowing toilet? Call (360) 954-6893 and we'll get to you as fast as we can during business hours, Mon–Fri, 8am–5pm.\nIf water is flooding your home after hours, shut off your main water valve and call us first thing in the morning.",["Book a plumber","Hours & service area"]],
   hours:["We're open Monday through Friday, 8am to 5pm, and we're based in Vancouver. We serve homes throughout Clark County, including Battle Ground, Ridgefield, Woodland, Camas, Washougal and more. Not sure we come out your way? Just ask.",["Book a plumber","Water heater"]],
   book:["Happy to help! Fill out the quick form at the top of the page, or call (360) 954-6893 and tell us what's going on. Even “there's a weird noise” works.",["Water heater","Hours & service area"]],
+  lic:["Yes. RJ Plumbing Services is licensed in Washington (Plumbing Contractor RJPLUPS797M8, Construction Contractor RJPLUPS803LT), bonded, insured and BBB Accredited.",["Book a plumber","Hours & service area"]],
+  comm:["No. We only work on homes. That focus lets us get really good at the plumbing problems homeowners deal with every day.",["Book a plumber","Hours & service area"]],
+  remodel:["Yes. We handle the plumbing for bathroom and kitchen remodels, from moving lines to installing new fixtures.",["Book a plumber","Hours & service area"]],
   cost:["Every home and every problem is different, so we don't quote prices over the phone without seeing the job. We'll look things over, explain your options and give you a clear quote before any work begins.",["Book a plumber","Hours & service area"]],
   other:["Thanks for reaching out! For the quickest help, call (360) 954-6893 (Mon–Fri, 8am–5pm) or use the form on this page and a local plumber will get back to you.",["Book a plumber","Hours & service area"]]
  };
@@ -596,8 +600,8 @@ footer.site{background:#0b131b;color:#c3cfda;padding:60px 0 28px;font-size:.95re
  $('#chatx').addEventListener('click',close);
  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
  $('#chatf').addEventListener('submit',function(e){e.preventDefault();var i=$('#chati'),v=i.value.trim();if(!v)return;i.value='';var l=v.toLowerCase(),t=v;
-  var k=/cost|price|much|quote|pay/.test(l)?"cost":/heater|hot water/.test(l)?'Water heater':/drain|clog|sink|toilet/.test(l)?'Clogged drain':/leak|drip|slab/.test(l)?'A leak':/burst|flood|emergenc|urgent/.test(l)?'Urgent problem':/hour|open|area|serve|where/.test(l)?'Hours & service area':/book|schedule|appointment|quote/.test(l)?'Book a plumber':null;
-  add(t,'me');$$('.qr',cb).forEach(function(n){n.remove()});var a=A[k==="cost"?"cost":(map[k]||"other")];setTimeout(function(){add(a[0],'bot');qr(a[1])},450)});
+  var k=/licens|insur|bond/.test(l)?"lic":/commercial|business/.test(l)?"comm":/remodel|renovat/.test(l)?"remodel":/cost|price|much|quote|pay/.test(l)?"cost":/heater|hot water/.test(l)?'Water heater':/drain|clog|sink|toilet/.test(l)?'Clogged drain':/leak|drip|slab/.test(l)?'A leak':/burst|flood|emergenc|urgent/.test(l)?'Urgent problem':/hour|open|area|serve|where/.test(l)?'Hours & service area':/book|schedule|appointment|quote/.test(l)?'Book a plumber':null;
+  add(t,'me');$$('.qr',cb).forEach(function(n){n.remove()});var a=A[(k==="cost"||k==="lic"||k==="comm"||k==="remodel")?k:(map[k]||"other")];setTimeout(function(){add(a[0],'bot');qr(a[1])},450)});
 })();
 </script>
 </body>
